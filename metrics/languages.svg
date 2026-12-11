@@ -14,11 +14,11 @@
   <g clip-path="url(#bar)">
     <rect x="25.00" y="50" width="101.68" height="8" fill="#dea584"/>
     <rect x="126.68" y="50" width="84.37" height="8" fill="#f34b7d"/>
-    <rect x="211.06" y="50" width="61.57" height="8" fill="#3572A5"/>
-    <rect x="272.62" y="50" width="54.29" height="8" fill="#555555"/>
-    <rect x="326.91" y="50" width="23.68" height="8" fill="#3178c6"/>
-    <rect x="350.59" y="50" width="9.09" height="8" fill="#8092ab"/>
-    <rect x="359.68" y="50" width="15.32" height="8" fill="#8b949e"/>
+    <rect x="211.05" y="50" width="61.56" height="8" fill="#3572A5"/>
+    <rect x="272.61" y="50" width="54.29" height="8" fill="#555555"/>
+    <rect x="326.90" y="50" width="23.68" height="8" fill="#3178c6"/>
+    <rect x="350.58" y="50" width="9.11" height="8" fill="#8092ab"/>
+    <rect x="359.69" y="50" width="15.31" height="8" fill="#8b949e"/>
   </g>
   <circle cx="30" cy="76" r="5" fill="#dea584"/>
   <text x="41" y="80" class="lang">Rust <tspan fill="#8b949e">29.1%</tspan></text>
